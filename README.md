@@ -14,6 +14,7 @@ Open **Party** in the game and press **Copy invite link**, or read out the 5 let
 - The party leader picks the game, road and rounds. Everyone else presses **Ready up**.
 - Games: Points race, Teams, Sprint, Knockout, Bomb tag, Police chase and Cruise.
 - While driving, Enter opens chat, 1 to 6 send quick messages and V turns your mic on or off.
+- G in Cruise takes you straight to a friend. "Stay together" gives whoever is behind extra speed and brings you back near your friends after a crash.
 - Everyone needs the same version of the game, so refresh the page after an update.
 
 ## What is where
