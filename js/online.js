@@ -6,7 +6,7 @@
 'use strict';
 (() => {
   if (window.claude && window.claude.use) return; // inside Claude the game already has its own rooms
-  const ABC = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789', MAX = 8, PRE = 'nolift-v3-', OPT = window.PEEROPT || {};
+  const ABC = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789', MAX = 8, PRE = 'nolift-v4-', OPT = window.PEEROPT || {};
   const rnd = (n, a) => Array.from(crypto.getRandomValues(new Uint8Array(n)), v => a[v % a.length]).join('');
   const LOW = 'abcdefghijkmnpqrstuvwxyz23456789', clean = s => String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 5);
   const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { } } };
